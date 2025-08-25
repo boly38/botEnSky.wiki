@@ -2,12 +2,15 @@ This page is a study of free hosting solution for nodeJs Application
 
 ( new version of [historical one](https://github.com/boly38/botEnTrain/wiki/Free-nodeJs-app-hosting)
 
-- `Cyclic.sh` has been stopped ([blog post](https://www.cyclic.sh/posts/cyclic-is-shutting-down/)
-
+- `Cyclic.sh` has been stopped ([blog post](https://www.cyclic.sh/posts/cyclic-is-shutting-down/))
+- [fly.io](http://fly.io/) free allowance is now in [discontinued-plans](https://fly.io/docs/about/pricing/#discontinued-plans) a deprecated section :'(
+- [glitch](https://glitch.com/) is dead
+- [railway.com](https://railway.com/pricing) seems no more free / free only 30 days
 
 ## other ?
 - Koyeb (Free Instance) — Instance gratuite (512 MB, 0.1 vCPU), auto-deploy depuis Git, mais les services free peuvent “dormir” (réveil/cold start). Bon pour staging, micro-APIs. [Koyeb](https://www.koyeb.com/docs/faqs/pricing) [Koyeb Community](https://community.koyeb.com/t/web-service-keeps-being-unreachable-on-free-tier/3545)
 - Google Cloud Run (Always Free) — Déploie un container (Node) depuis GitHub via Cloud Build, quotas gratuits mensuels (CPU/RAM) qui suffisent à de petits services. Plus “cloud”, mais reste simple. [prices](https://cloud.google.com/free/docs/free-cloud-features?hl=fr#free-tier-usage-limits)
+
 
 
 ## render.com
