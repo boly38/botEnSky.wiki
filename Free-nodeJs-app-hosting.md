@@ -6,7 +6,9 @@ This page is a study of free hosting solution for nodeJs Application
 
 
 ## other ?
-TODO
+- Koyeb (Free Instance) — Instance gratuite (512 MB, 0.1 vCPU), auto-deploy depuis Git, mais les services free peuvent “dormir” (réveil/cold start). Bon pour staging, micro-APIs. [Koyeb](https://www.koyeb.com/docs/faqs/pricing) [Koyeb Community](https://community.koyeb.com/t/web-service-keeps-being-unreachable-on-free-tier/3545)
+- Google Cloud Run (Always Free) — Déploie un container (Node) depuis GitHub via Cloud Build, quotas gratuits mensuels (CPU/RAM) qui suffisent à de petits services. Plus “cloud”, mais reste simple. [prices](https://cloud.google.com/free/docs/free-cloud-features?hl=fr#free-tier-usage-limits)
+
 
 ## render.com
 - https://render.com/
