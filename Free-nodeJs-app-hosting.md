@@ -1,7 +1,8 @@
 This page is a study of free hosting solution for nodeJs Application
 
-( new version of [historical one](https://github.com/boly38/botEnTrain/wiki/Free-nodeJs-app-hosting)
+( new version of [historical one](https://github.com/boly38/botEnTrain/wiki/Free-nodeJs-app-hosting) )
 
+not retained : 
 - `Cyclic.sh` has been stopped ([blog post](https://www.cyclic.sh/posts/cyclic-is-shutting-down/))
 - [fly.io](http://fly.io/) free allowance is now in [discontinued-plans](https://fly.io/docs/about/pricing/#discontinued-plans) a deprecated section :'(
 - [glitch](https://glitch.com/) is dead
