@@ -23,7 +23,7 @@ Papers:
 - - set app dns, settings, view app logs
 
 Try:
-- ⚙️ boly38/fastify-todo#3 - [Study locally with a simple nodejs app
+- [⚙️ boly38/fastify-todo#3](https://github.com/boly38/fastify-todo/issues/3) - Study locally with a simple nodejs app
 
 ## [CapRover](https://caprover.com/)
 
