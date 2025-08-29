@@ -5,14 +5,14 @@ This document is trying to list/describe free and opensource PaaS (Platform as a
 
 ## 1. [JustDeploy](https://justdeploy.app/)
 
-<img width="1277" height="571" alt="Image" src="https://github.com/user-attachments/assets/769ac79f-4fbc-45f4-8401-babea3d192a2" />
+<img width="577" alt="Image" src="https://github.com/user-attachments/assets/769ac79f-4fbc-45f4-8401-babea3d192a2" />
 
 simple🤖🧠 : connectez votre dépôt GitHub et déployez en quelques minutes sans configuration complexe.
 Supporte Docker et Docker-Compose, déploiement sur tout VPS accessible via SSH (DigitalOcean, Hetzner, AWS…) 
 
 - [source github](https://github.com/cchalop1/JustDeploy)
 - [JustDeploy blog post](https://justdeploy.app/blog/top-5-open-source-paas-platforms-2025)
-- [Study locally - with simple app](https://github.com/boly38/fastify-todo/issues/3)
+- ⚙️ boly38/fastify-todo#3 - [Study locally with a simple nodejs app
 
 ## 2. [CapRover](https://caprover.com/)
 
