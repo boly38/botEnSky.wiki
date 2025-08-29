@@ -1,4 +1,4 @@
-This document is trying to list/describe free and opensource PaaS (Platform as a Service - heroku/render's like) that could fit botEnSky needs ([#142](https://github.com/boly38/botEnSky/issues/142)
+This document is trying to list/describe free and opensource PaaS (Platform as a Service - heroku/render's like) that could fit botEnSky needs ([#142](https://github.com/boly38/botEnSky/issues/142))
 
 - Table of content : cf. right panel
 Legend: 
