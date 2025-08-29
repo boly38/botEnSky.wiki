@@ -8,6 +8,25 @@ Papers:
 - [justdeploy blog top-5-open-source-paas-platforms-2025](https://justdeploy.app/blog/top-5-open-source-paas-platforms-2025)
 
 
+## Coolify (⚠️ wip)
+
+- [doc](https://coolify.io/docs/get-started/introduction)
+- ➕ seems popular
+
+Try:
+- [⚙️ boly38/fastify-todo#3](https://github.com/boly38/fastify-todo/issues/3) - Study locally with a simple nodejs app
+
+
+🤖🧠 
+
+Plateforme très complète et moderne.
+[videos](https://coolify.io/docs/get-started/videos)
+
+Supporte déploiements depuis Git (GitHub, GitLab, Bitbucket), Docker, visualisation en temps réel, gestion des previews de branches, intégrations nombreuses, terminal intégré, déploiement sur tout serveur SSH accessible. 
+[JustDeploy](https://justdeploy.app/blog/top-5-open-source-paas-platforms-2025?utm_source=chatgpt.com)
+.
+
+Grosse base de contributeurs et adaptée aux équipes ou besoins plus avancés.
 ## [JustDeploy](https://justdeploy.app/)
 
 [github.com/cchalop1/JustDeploy](https://github.com/cchalop1/JustDeploy)
@@ -21,6 +40,9 @@ Papers:
 - - connect to github as github application
 - - select git repository to deploy
 - - set app dns, settings, view app logs
+
+➕ simplicity
+➖ first try : got some blockers for now
 
 Try:
 - [⚙️ boly38/fastify-todo#3](https://github.com/boly38/fastify-todo/issues/3) - Study locally with a simple nodejs app
@@ -41,7 +63,7 @@ Version light de Heroku, en open source.
 Déploiement via Git push, gestion des conteneurs avec Docker, extensible grâce aux plugins (SSL, bases de données, notifications…) 
 [qovery.com](https://www.qovery.com/blog/top-8-tools-to-build-your-own-paas/?utm_source=chatgpt.com)
 [Back4App Blog](https://blog.back4app.com/free-paas/?utm_source=chatgpt.com)
-.
+
 
 Pas d’interface graphique (CLI uniquement), mais très bien pour les développeurs qui préfèrent le terminal.
 
@@ -52,17 +74,3 @@ PaaS open source plus robuste pour la gestion de clusters et services.
 Déploiement via Git ou images Docker, API pour intégrer services externes, montée en charge simplifiée (scaling), logs, découverte de services. 
 [TechTarget](https://www.techtarget.com/searchcloudcomputing/feature/6-open-source-PaaS-options-developers-should-know?utm_source=chatgpt.com)
 [neveropen.tech](https://neveropen.tech/2024/09/04/top-open-source-cloud-platforms-and-solutions/?utm_source=chatgpt.com)
-.
-
-## 🤖🧠Coolify
-
-seems popular
-
-Plateforme très complète et moderne.
-[videos](https://coolify.io/docs/get-started/videos)
-
-Supporte déploiements depuis Git (GitHub, GitLab, Bitbucket), Docker, visualisation en temps réel, gestion des previews de branches, intégrations nombreuses, terminal intégré, déploiement sur tout serveur SSH accessible. 
-[JustDeploy](https://justdeploy.app/blog/top-5-open-source-paas-platforms-2025?utm_source=chatgpt.com)
-.
-
-Grosse base de contributeurs et adaptée aux équipes ou besoins plus avancés.
