@@ -1,6 +1,6 @@
 This page is a study of free hosting solution for nodeJs Application
 
-( new version of [historical one](https://github.com/boly38/botEnTrain/wiki/Free-nodeJs-app-hosting) )
+( new version of [historical one](https://github.com/boly38/botEnTrain/wiki/Free-nodeJs-app-hosting) / quoted in #142 )
 
 not retained : 
 - `Cyclic.sh` has been stopped ([blog post](https://www.cyclic.sh/posts/cyclic-is-shutting-down/))
