@@ -14,7 +14,7 @@ Papers:
 - ➕ seems popular
 
 Try:
-- [⚙️ boly38/fastify-todo#3](https://github.com/boly38/fastify-todo/issues/3) - Study locally with a simple nodejs app
+- [⚙️ boly38/fastify-todo#5](https://github.com/boly38/fastify-todo/issues/5) - Study locally with a simple nodejs app
 
 
 🤖🧠 
