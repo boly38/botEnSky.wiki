@@ -34,9 +34,8 @@ Plateforme open source très populaire, intuitive.
 - ➕ Intègre Let’s Encrypt SSL
 - ℹ️need dedicated VM with 1GB RAM
 
-## Dokku
+## 🤖🧠Dokku
 
-🤖🧠
 Version light de Heroku, en open source.
 
 Déploiement via Git push, gestion des conteneurs avec Docker, extensible grâce aux plugins (SSL, bases de données, notifications…) 
@@ -46,9 +45,8 @@ Déploiement via Git push, gestion des conteneurs avec Docker, extensible grâce
 
 Pas d’interface graphique (CLI uniquement), mais très bien pour les développeurs qui préfèrent le terminal.
 
-## Tsuru
+## 🤖🧠Tsuru
 
-🤖🧠
 PaaS open source plus robuste pour la gestion de clusters et services.
 
 Déploiement via Git ou images Docker, API pour intégrer services externes, montée en charge simplifiée (scaling), logs, découverte de services. 
@@ -56,11 +54,10 @@ Déploiement via Git ou images Docker, API pour intégrer services externes, mon
 [neveropen.tech](https://neveropen.tech/2024/09/04/top-open-source-cloud-platforms-and-solutions/?utm_source=chatgpt.com)
 .
 
-## Coolify
+## 🤖🧠Coolify
 
 seems popular
 
-🤖🧠
 Plateforme très complète et moderne.
 [videos](https://coolify.io/docs/get-started/videos)
 
