@@ -8,6 +8,7 @@ Legend:
 ## [JustDeploy](https://justdeploy.app/)
 
 [github.com/cchalop1/JustDeploy](https://github.com/cchalop1/JustDeploy)
+
 <img width="577" alt="Image" src="https://github.com/user-attachments/assets/769ac79f-4fbc-45f4-8401-babea3d192a2" />
 
 - go lang, one line setup
