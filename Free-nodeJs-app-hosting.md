@@ -1,6 +1,6 @@
 This page is a study of free hosting solution for nodeJs Application
 
-( new version of [historical one](https://github.com/boly38/botEnTrain/wiki/Free-nodeJs-app-hosting) / quoted in #142 )
+( new version of [historical one](https://github.com/boly38/botEnTrain/wiki/Free-nodeJs-app-hosting) / quoted in [#142](https://github.com/boly38/botEnSky/issues/142) )
 
 not retained : 
 - `Cyclic.sh` has been stopped ([blog post](https://www.cyclic.sh/posts/cyclic-is-shutting-down/))
@@ -24,4 +24,4 @@ Pro
 
 Con
 - sleep/down time
-- plantNet API is filtering this origin ( #135) 
+- plantNet API is filtering this origin ([#135](https://github.com/boly38/botEnSky/issues/135)) 
