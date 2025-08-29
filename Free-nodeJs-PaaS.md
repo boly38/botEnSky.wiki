@@ -11,7 +11,7 @@ Papers:
 ## [Coolify](https://coolify.io/) (⚠️ wip)
 [github.com/coollabsio/coolify](https://github.com/coollabsio/coolify)
 
-<img width="1132" height="759" alt="image" src="https://github.com/user-attachments/assets/fb02d109-d2d6-42a6-80cd-c3c8df8c976d" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fb02d109-d2d6-42a6-80cd-c3c8df8c976d" />
 
 - [doc](https://coolify.io/docs/get-started/introduction)
 - ➕ seems popular
