@@ -8,14 +8,15 @@ Legend:
 ## [JustDeploy](https://justdeploy.app/)
 
 [github.com/cchalop1/JustDeploy](https://github.com/cchalop1/JustDeploy)
+<img width="577" alt="Image" src="https://github.com/user-attachments/assets/769ac79f-4fbc-45f4-8401-babea3d192a2" />
+
 - go lang, one line setup
 - Places a strong emphasis on simplicity
 - produce and use docker containers (core engine justDeploy, traefik, you app bundled with nixpacks)
 - provide a minimalist UI 
 - - connect to github as github application
 - - select git repository to deploy
-
-<img width="577" alt="Image" src="https://github.com/user-attachments/assets/769ac79f-4fbc-45f4-8401-babea3d192a2" />
+- - set app dns, settings, view app logs
 
 Papers:
 - [JustDeploy blog post](https://justdeploy.app/blog/top-5-open-source-paas-platforms-2025)
