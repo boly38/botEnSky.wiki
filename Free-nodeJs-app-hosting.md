@@ -24,4 +24,4 @@ Pro
 
 Con
 - sleep/down time
-- plantNet API is filtering this origin ( https://github.com/boly38/botEnSky/issues/135) 
+- plantNet API is filtering this origin ( #135) 
