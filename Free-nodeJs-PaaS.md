@@ -7,13 +7,20 @@ Legend:
 
 ## [JustDeploy](https://justdeploy.app/)
 
+[github.com/cchalop1/JustDeploy](https://github.com/cchalop1/JustDeploy)
+- go lang, one line setup
+- Places a strong emphasis on simplicity
+- produce and use docker containers (core engine justDeploy, traefik, you app bundled with nixpacks)
+- provide a minimalist UI 
+- - connect to github as github application
+- - select git repository to deploy
+
 <img width="577" alt="Image" src="https://github.com/user-attachments/assets/769ac79f-4fbc-45f4-8401-babea3d192a2" />
 
-simple🤖🧠 : connectez votre dépôt GitHub et déployez en quelques minutes sans configuration complexe.
-Supporte Docker et Docker-Compose, déploiement sur tout VPS accessible via SSH (DigitalOcean, Hetzner, AWS…) 
-
-- [source github](https://github.com/cchalop1/JustDeploy)
+Papers:
 - [JustDeploy blog post](https://justdeploy.app/blog/top-5-open-source-paas-platforms-2025)
+
+Try:
 - ⚙️ boly38/fastify-todo#3 - [Study locally with a simple nodejs app
 
 ## [CapRover](https://caprover.com/)
