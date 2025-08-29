@@ -8,7 +8,10 @@ Papers:
 - [justdeploy blog top-5-open-source-paas-platforms-2025](https://justdeploy.app/blog/top-5-open-source-paas-platforms-2025)
 
 
-## Coolify (⚠️ wip)
+## [Coolify](https://coolify.io/) (⚠️ wip)
+[github.com/coollabsio/coolify](https://github.com/coollabsio/coolify)
+
+<img width="1132" height="759" alt="image" src="https://github.com/user-attachments/assets/fb02d109-d2d6-42a6-80cd-c3c8df8c976d" />
 
 - [doc](https://coolify.io/docs/get-started/introduction)
 - ➕ seems popular
@@ -27,6 +30,9 @@ Supporte déploiements depuis Git (GitHub, GitLab, Bitbucket), Docker, visualisa
 .
 
 Grosse base de contributeurs et adaptée aux équipes ou besoins plus avancés.
+
+
+
 ## [JustDeploy](https://justdeploy.app/)
 
 [github.com/cchalop1/JustDeploy](https://github.com/cchalop1/JustDeploy)
