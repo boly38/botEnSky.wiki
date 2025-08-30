@@ -11,16 +11,17 @@ Papers:
 ## [Coolify](https://coolify.io/) (⚠️ wip)
 [github.com/coollabsio/coolify](https://github.com/coollabsio/coolify)
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/fb02d109-d2d6-42a6-80cd-c3c8df8c976d" />
+<img width="1136" height="488" alt="image" src="https://github.com/user-attachments/assets/f6e3729e-fe7b-4d96-97c1-f1ea2b5bad9d" />
 
 - [doc](https://coolify.io/docs/get-started/introduction)
 - ➕ seems popular
-- ➕ Res Boly38 - ([fastify#5](https://github.com/boly38/fastify-todo/issues/5)) very-first try from local WSL2 works very well : clean doc, clean UI, lots of configuration / features. To dig more but very promising! A nice product.
+- ➕ Rex Boly38 - ([fastify#5](https://github.com/boly38/fastify-todo/issues/5)) very-first try from local WSL2 works very well : clean doc, clean UI, lots of configuration / features. To dig more but very promising! A nice product.
 
 Try:
 - [⚙️ boly38/fastify-todo#5](https://github.com/boly38/fastify-todo/issues/5) - Study locally with a simple nodejs app
 
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fb02d109-d2d6-42a6-80cd-c3c8df8c976d" />
 🤖🧠 
 
 Plateforme très complète et moderne.
