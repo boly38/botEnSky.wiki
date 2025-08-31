@@ -50,6 +50,7 @@ Grosse base de contributeurs et adaptée aux équipes ou besoins plus avancés.
 - - set app dns, settings, view app logs
 
 ➕ simplicity
+
 ➖ first try : got some blockers for now
 
 Try:
