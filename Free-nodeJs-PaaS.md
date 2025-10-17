@@ -16,6 +16,7 @@ Papers:
 - [doc](https://coolify.io/docs/get-started/introduction)
 - ➕ seems popular
 - ➕ Rex Boly38 - ([fastify#5](https://github.com/boly38/fastify-todo/issues/5)) very-first try from local WSL2 works very well : clean doc, clean UI, lots of configuration / features. To dig more but very promising! A nice product. 🚀 
+- ➖ somes issue with coolify-proxy in `Docker compose` deployment mode [ex1](https://github.com/coollabsio/coolify/issues/4605) [ex2](https://www.reddit.com/r/coolify/comments/1je4gsa/coolify_deployed_apps_randomly_stop_working_until/)
 
 Try:
 - [⚙️ boly38/fastify-todo#5](https://github.com/boly38/fastify-todo/issues/5) - Study locally with a simple nodejs app
@@ -51,7 +52,7 @@ Grosse base de contributeurs et adaptée aux équipes ou besoins plus avancés.
 
 ➕ simplicity
 
-➖ first try : got some blockers for now
+➖ first try : 🔴 got some blockers for now
 
 Try:
 - [⚙️ boly38/fastify-todo#3](https://github.com/boly38/fastify-todo/issues/3) - Study locally with a simple nodejs app 🔴 
