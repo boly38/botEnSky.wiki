@@ -60,7 +60,7 @@ You can use these services to create subdomains directly under their provided do
 
 ---
 
-### 🧭 Summary
+## 🧭 Summary
 
 | Provider | Domain Pattern | Dynamic DNS | DNS Records | Requires Domain Ownership | Active |
 |-----------|----------------|--------------|--------------|----------------------------|--------|
