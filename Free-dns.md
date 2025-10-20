@@ -1,0 +1,4 @@
+
+- DuckDNS
+- FreeDNS 
+- afraid.org
