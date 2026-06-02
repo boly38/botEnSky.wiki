@@ -1,4 +1,6 @@
-## providers candidates
+UrlShortenerService : goal is to provide one or more shortener url service(s) in order to manage avibase link : saving post message content length to add more ID details
+
+## Free providers candidates
 | Provider | Auth | Free quota | API style | Comment |
 |---|---|---|---|---|
 | **TinyURL** | None | Unlimited | `GET api-create.php?url=` | 👎 ads on intermediate redirect page|
