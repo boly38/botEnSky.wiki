@@ -2,9 +2,9 @@
 |---|---|---|---|---|
 | **TinyURL** | None | Unlimited | `GET api-create.php?url=` | 👎 ads on intermediate redirect page|
 | **is.gd / v.gd** | None | large free quota| `GET create.php?url=` [example](https://github.com/boly38/botEnSky/blob/main/tests/manual/isgd_raw_api.js) | 🚫 protected by cloudflare / ⁉️ no response to contact (May28)|
-| **dub.co** | Bearer token | 25 links/month | REST + SDK (TS/JS) | not tested |
-| **Short.io** | API key | 1 000 links total | REST | not tested |
-| **Bitly** | OAuth | 10 links/month | REST | not tested |
+| **dub.co** | Bearer token | [25 links/month](https://dub.co/pricing/links) | REST + SDK (TS/JS) | not tested / may be one of a provider "list"|
+| **Short.io** | API key | [1 000 links total](https://short.io/fr/pricing/?currency=EUR) | REST | not tested / ➖ fixed quota limit|
+| **Bitly** | OAuth | [5 links/month](https://bitly.com/pages/fr/tarifs) | REST | not tested / may be one of a provider "list" |
 
 
 ## Historic 2026
