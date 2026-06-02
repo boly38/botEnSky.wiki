@@ -1,13 +1,14 @@
 | Provider | Auth | Free quota | API style | Comment |
 |---|---|---|---|---|
 | **TinyURL** | None | Unlimited | `GET api-create.php?url=` | 👎 ads on intermediate redirect page|
+| **is.gd / v.gd** | None | large free quota| `GET create.php?url=` [example](https://github.com/boly38/botEnSky/blob/main/tests/manual/isgd_raw_api.js) | 🚫 protected by cloudflare / ⁉️ no response to contact (May28)|
 | **dub.co** | Bearer token | 25 links/month | REST + SDK (TS/JS) | not tested |
 | **Short.io** | API key | 1 000 links total | REST | not tested |
 | **Bitly** | OAuth | 10 links/month | REST | not tested |
 
 
 ## Historic 2026
-- Jan 26 - #153 - replace TinyURL by is.gd
+- Jan 26 - [#153](https://github.com/boly38/botEnSky/issues/153) - replace TinyURL by is.gd
 - May 20 - #182 - is.gd 403 (cloudflare challenge)
 - May 28 - #190 - v.gd as fallback 
 - May 30 - #201 - is.gd and v.gd cloudflare challenge -> revert to TinyURL
