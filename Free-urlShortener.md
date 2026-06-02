@@ -6,7 +6,7 @@
 | **dub.co** | Bearer token | [25/month](https://dub.co/pricing/links) | REST + SDK (TS/JS) | not tested / may be one of a provider "list"|
 | **Bitly** | OAuth | [5/month](https://bitly.com/pages/fr/tarifs) | REST | not tested / may be one of a provider "list" |
 | **urlr.me** | ? | [10/month](https://urlr.me/en/plans/pricing) | REST | not tested / may be one of a provider "list" |
-| **tinu.be** | none | unlimited / no pricing | like portal http post | tested / slow? / 👎 poor domain name confidence (used by fishing?) |
+| **tinu.be** | none | unlimited / no pricing | like portal http post | slow? / 👎 poor domain name confidence (used by fishing?) |
 
 
 ## Not tested due to ➖ fixed quota limit
