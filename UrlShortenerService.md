@@ -23,7 +23,7 @@ UrlShortenerService : goal is to provide one or more shortener url service(s) in
 ### spoo.me
 - ➕ free plan and restrictions seems very generous
 - ℹ️ I asked them for pricing / free plan limitations on their discord
-- ➖ ⚠️ some issue with their portal (ex. login / api key creation / videcoding?)
+- ➖ ⚠️ some issue with their portal (ex. login / api key creation : sometime popin disapears)
 
 ## Historic 2026
 - Jan 26 - [#153](https://github.com/boly38/botEnSky/issues/153) - replace TinyURL by is.gd
