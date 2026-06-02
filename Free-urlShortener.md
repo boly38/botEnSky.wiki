@@ -1,11 +1,17 @@
+## providers candidates
 | Provider | Auth | Free quota | API style | Comment |
 |---|---|---|---|---|
 | **TinyURL** | None | Unlimited | `GET api-create.php?url=` | 👎 ads on intermediate redirect page|
 | **is.gd / v.gd** | None | large free quota| `GET create.php?url=` [example](https://github.com/boly38/botEnSky/blob/main/tests/manual/isgd_raw_api.js) | 🚫 protected by cloudflare / ⁉️ no response to contact (May28)|
 | **dub.co** | Bearer token | [25 links/month](https://dub.co/pricing/links) | REST + SDK (TS/JS) | not tested / may be one of a provider "list"|
-| **Short.io** | API key | [1 000 links total](https://short.io/fr/pricing/?currency=EUR) | REST | not tested / ➖ fixed quota limit|
 | **Bitly** | OAuth | [5 links/month](https://bitly.com/pages/fr/tarifs) | REST | not tested / may be one of a provider "list" |
 
+## Not tested due to ➖ fixed quota limit
+- [short.io](https://short.io)([1000](https://short.io/fr/pricing/))
+- [urlshort.dev](https://www.urlshort.dev/)(100)
+
+## sources
+- [github 738/awesome-url-shortener](https://github.com/738/awesome-url-shortener)
 
 ## Historic 2026
 - Jan 26 - [#153](https://github.com/boly38/botEnSky/issues/153) - replace TinyURL by is.gd
