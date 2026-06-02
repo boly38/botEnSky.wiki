@@ -9,7 +9,7 @@ UrlShortenerService : goal is to provide one or more shortener url service(s) in
 | **Bitly** | OAuth | [5/month](https://bitly.com/pages/fr/tarifs) | REST | not tested / may be one of a provider "list" |
 | **urlr.me** | ? | [10/month](https://urlr.me/en/plans/pricing) | REST | not tested / may be one of a provider "list" |
 | **tinu.be** | none | unlimited / no pricing | like portal http post | slow? / 👎 poor domain name [confidence note](https://fr.gridinsoft.com/online-virus-scanner/url/tinu-be) (used by fishing?) |
-| **spoo.me** | none or API Key | no pricing | post | I asked them for pricing / free plan limitations on their discord
+| **spoo.me** | none or API Key | no pricing | post | cf. dedicated § spoo.me
 
 
 ## Not tested due to ➖ fixed quota limit
@@ -18,6 +18,12 @@ UrlShortenerService : goal is to provide one or more shortener url service(s) in
 
 ## sources
 - [github 738/awesome-url-shortener](https://github.com/738/awesome-url-shortener)
+
+## More details
+### spoo.me
+- ➕ free plan and restrictions seems very generous
+- ℹ️ I asked them for pricing / free plan limitations on their discord
+- ➖ ⚠️ some issue with their portal (ex. login / api key creation / videcoding?)
 
 ## Historic 2026
 - Jan 26 - [#153](https://github.com/boly38/botEnSky/issues/153) - replace TinyURL by is.gd
