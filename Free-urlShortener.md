@@ -2,7 +2,7 @@
 | Provider | Auth | Free quota | API style | Comment |
 |---|---|---|---|---|
 | **TinyURL** | None | Unlimited | `GET api-create.php?url=` | 👎 ads on intermediate redirect page|
-| **is.gd / v.gd** | None | large free quota| `GET create.php?url=` [example](https://github.com/boly38/botEnSky/blob/main/tests/manual/isgd_raw_api.js) | 🚫 protected by cloudflare / ⁉️ no response to contact (May28)|
+| **is.gd / v.gd** | None | large [free rate restrictions](https://is.gd/apishorteningreference.php#restrict)| `GET create.php?url=` [example](https://github.com/boly38/botEnSky/blob/main/tests/manual/isgd_raw_api.js) | 🚫 protected by cloudflare / ⁉️ no response to contact (May28)|
 | **dub.co** | Bearer token | [25/month](https://dub.co/pricing/links) | REST + SDK (TS/JS) | not tested / may be one of a provider "list"|
 | **Bitly** | OAuth | [5/month](https://bitly.com/pages/fr/tarifs) | REST | not tested / may be one of a provider "list" |
 | **urlr.me** | ? | [10/month](https://urlr.me/en/plans/pricing) | REST | not tested / may be one of a provider "list" |
