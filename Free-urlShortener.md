@@ -9,7 +9,7 @@
 
 ## Historic 2026
 - Jan 26 - [#153](https://github.com/boly38/botEnSky/issues/153) - replace TinyURL by is.gd
-- May 20 - #182 - is.gd 403 (cloudflare challenge)
-- May 28 - #190 - v.gd as fallback 
-- May 30 - #201 - is.gd and v.gd cloudflare challenge -> revert to TinyURL
-- May 31 - #207 created - need an alternative
+- May 20 - [#182](https://github.com/boly38/botEnSky/issues/182) - is.gd 403 => 🚫 protected by cloudflare
+- May 28 - [PR#190](https://github.com/boly38/botEnSky/pull/190) - v.gd as fallback 
+- May 30 - [#201](https://github.com/boly38/botEnSky/issues/201) - is.gd and v.gd => 🚫 both protected by cloudflare => revert to TinyURL
+- May 31 - [#207](https://github.com/boly38/botEnSky/issues/207) created - need an alternative
