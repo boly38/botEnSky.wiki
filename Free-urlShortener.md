@@ -7,6 +7,7 @@
 | **Bitly** | OAuth | [5/month](https://bitly.com/pages/fr/tarifs) | REST | not tested / may be one of a provider "list" |
 | **urlr.me** | ? | [10/month](https://urlr.me/en/plans/pricing) | REST | not tested / may be one of a provider "list" |
 | **tinu.be** | none | unlimited / no pricing | like portal http post | slow? / 👎 poor domain name [confidence note](https://fr.gridinsoft.com/online-virus-scanner/url/tinu-be) (used by fishing?) |
+| **spoo.me** | none or API Key | no pricing | post | I asked them for pricing / free plan limitations on their discord
 
 
 ## Not tested due to ➖ fixed quota limit
